@@ -2,21 +2,21 @@
   "version": 1,
   "assets": {
     "OSM.json": {
-      "path": "data/OSM.c8c29a1a7259.bin.br",
-      "hash": "c8c29a1a7259",
-      "size": 12296167,
+      "path": "data/OSM.2f7c82096bb7.bin.br",
+      "hash": "2f7c82096bb7",
+      "size": 12501756,
       "metadata": {
-        "dataFetchDate": "2026-10-29",
+        "dataFetchDate": "2026-12-05",
         "wayDefaultsEncoding": "omit-empty-v1"
       }
     },
     "trains.json": {
-      "path": "data/trains.74aac6d093f7.json.br",
-      "hash": "74aac6d093f7",
-      "size": 1807442,
+      "path": "data/trains.9448aebb7778.json.br",
+      "hash": "9448aebb7778",
+      "size": 1977888,
       "metadata": {
-        "dataFetchDate": "2026-10-29",
-        "trainScheduleDate": "2026-10-29",
+        "dataFetchDate": "2026-12-06",
+        "trainScheduleDate": "2026-12-06",
         "routePathEncoding": "id-kind-v1",
         "routeSegmentEncoding": "path-distance-dictionary-v1"
       }
