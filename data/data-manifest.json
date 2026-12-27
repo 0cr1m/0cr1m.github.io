@@ -2,26 +2,26 @@
   "version": 1,
   "assets": {
     "OSM.json": {
-      "path": "data/OSM.aa91a134b9a5.bin.br",
-      "hash": "aa91a134b9a5",
-      "size": 12559025,
+      "path": "data/OSM.b1fd4949e923.bin.br",
+      "hash": "b1fd4949e923",
+      "size": 12553258,
       "metadata": {
-        "dataFetchDate": "2026-12-26",
-        "dataLastModified": "2026-12-25T21:21:35.000Z",
+        "dataFetchDate": "2026-12-27",
+        "dataLastModified": "2026-12-26T21:21:21.000Z",
         "wayDefaultsEncoding": "omit-empty-v1"
       }
     },
     "trains.json": {
-      "path": "data/trains.e4b48b76e29d.json.br",
-      "hash": "e4b48b76e29d",
-      "size": 2404605,
+      "path": "data/trains.632092b569ed.json.br",
+      "hash": "632092b569ed",
+      "size": 2404436,
       "metadata": {
-        "dataFetchDate": "2026-12-26",
-        "trainScheduleDate": "2026-12-26",
-        "dataLastModified": "2026-12-22T14:46:06.000Z",
+        "dataFetchDate": "2026-12-27",
+        "trainScheduleDate": "2026-12-27",
+        "dataLastModified": "2026-12-26T14:44:54.000Z",
         "serviceDateRange": [
-          "2026-12-11",
-          "2027-02-24"
+          "2026-12-12",
+          "2027-02-25"
         ],
         "serviceCalendarEncoding": "date-bitmap-dictionary-v1",
         "routePathEncoding": "id-kind-v1",
